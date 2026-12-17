@@ -1,0 +1,19 @@
+README.md
+  s_de723807b3fec5::t_ab4f0e88a8f385 40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cb5243d37b6ff9056d3202cd049aaa5d352cdc1b",
+  "prompts": {},
+  "sessions": {
+    "s_de723807b3fec5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "73bcff12-0dd5-4fef-9d9d-63f7af2b6d23",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Lomank <lomank20022@gmail.com>"
+    }
+  }
+}
