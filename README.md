@@ -37,4 +37,4 @@ npm run package:store   # builds dist/ and writes curratio-<version>.zip
 - Listing text and permission justifications: [docs/STORE_SUBMISSION.md](docs/STORE_SUBMISSION.md)
 - Privacy policy: [docs/PRIVACY.md](docs/PRIVACY.md)
 
-Design spec: `docs/superpowers/specs/2026-09-27-fx-rates-extension-design.md`.
+Design spec: `docs/specs/2026-09-27-fx-rates-extension-design.md`.
